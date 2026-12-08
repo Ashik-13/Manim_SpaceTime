@@ -1,0 +1,4 @@
+# This file records the segment order used by Manim.
+file 'file:C:/Users/u2103/manimations/media/videos/main/480p15/partial_movie_files/HelloWorld/b96df3b26b5633bfdaeb3523a0940280dfaac8634318ec9d2516377861d1f1e3.mp4'
+file 'file:C:/Users/u2103/manimations/media/videos/main/480p15/partial_movie_files/HelloWorld/5749863f3d1b67b12bf5be427dfd60c5bd32260fe14c9749156b16c990790faf.mp4'
+file 'file:C:/Users/u2103/manimations/media/videos/main/480p15/partial_movie_files/HelloWorld/beb677925cf680fbf5c9ccf67dcea29a96ac388828956d0081125931be98abd7.mp4'
