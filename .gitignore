@@ -8,3 +8,9 @@ media/videos/**/partial_movie_file_list.txt
 .mypy_cache/
 .ruff_cache/
 .env
+
+# Manim Render Files
+media/videos/
+media/partial_movie_files/
+media/Tex/
+
